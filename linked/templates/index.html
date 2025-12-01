@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Code</title>
+</head>
+
+<body>
+    <p>Stored XSS</p>
+    <button onclick="location.href='/stored_xss'">취약한 페이지</button>
+    <button onclick="location.href='/stored_xss/secure'">보완된 페이지</button>
+    <p>Cmd Injection</p>
+    <button onclick="location.href='/code_i'">취약한 페이지</button>
+    <button onclick="location.href='/code_i/secure'">보완된 페이지</button>
+    <p>Path Traversal</p>
+    <button onclick="location.href='/path_traversal'">취약한 페이지</button>
+    <button onclick="location.href='/path_traversal/secure'">보완된 페이지</button>
+</body>
+
+</html>
